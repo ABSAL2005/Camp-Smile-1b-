@@ -1,0 +1,200 @@
+{
+    "Title": "Camp Smile",
+    "Credits": "Created by Alan Salazar (albesala@ucsc.edu).",
+    "InitialLocation": "Cabin A",
+    "Locations": {
+        "Cabin A": {
+            "Body": "You wake up in a dim wooden cabin, your head throbbing.<br>The air smells damp, like the place has been abandoned for years.<br>You don’t remember how you got here.<br>The door creaks slightly, as if something or someone just left.",
+            "Choices": [
+                {
+                    "Text": "Cabin B",
+                    "Target": "Cabin B"
+                },
+                {
+                    "Text": "Mess Hall",
+                    "Target": "Mess Hall"
+                }
+            ]
+        },
+        "Cabin B": {
+            "Body": "This cabin is nearly identical to the one you woke up in, but the beds are disturbed.<br>Scratch marks run along the walls, deep and uneven,<br>like someone tried to claw their way out.",
+            "Choices": [
+                {
+                    "Text": "Campfire Area",
+                    "Target": "Campfire Area"
+                },
+                {
+                    "Text": "Cabin A",
+                    "Target": "Cabin A"
+                }
+            ]
+        },
+        "Mess Hall": {
+            "Body": "Long tables stretch across the mess hall, covered in dust and old trays.<br>Half-eaten food sits hardened on plates.<br>A faint buzzing hum lingers in the air.",
+            "Choices": [
+                {
+                    "Text": "Campfire Area",
+                    "Target": "Campfire Area"
+                },
+                {
+                    "Text": "Cabin A",
+                    "Target": "Cabin A"
+                }                
+            ]
+        },
+        "Campfire Area": {
+            "Body": "The campfire is cold, but the wood is arranged as if it was meant to be lit recently.<br>The surrounding benches are empty.<br>For a moment, you feel like you're being watched from the treeline.",
+            "Choices": [
+                {
+                    "Text": "Forest Path",
+                    "Target": "Forest Path"
+                }
+            ]
+        },
+        "Forest Path": {
+            "Body": "A narrow dirt path leads deeper into the forest.<br>The trees feel too close together, their branches blocking out most of the light.<br>The silence here feels unnatural.",
+            "Choices": [
+                {
+                    "Text": "Deep Woods",
+                    "Target": "Deep Woods"
+                },
+                {
+                    "Text": "Lake",
+                    "Target": "Lake"
+                },
+                {
+                    "Text": "Storage Area",
+                    "Target": "Storage Area"
+                }
+            ]
+        },
+        "Deep Woods": {
+            "Body": "The forest grows thicker, darker.<br>You hear faint whispers, though no one is there.<br>When you turn your head, the sound stops immediately.",
+            "Choices": [
+                {
+                    "Text": "Dock",
+                    "Target": "Dock"
+                },
+                {
+                    "Text": "Forest Path",
+                    "Target": "Forest Path"
+                }
+            ]
+        },
+        "Lake": {
+            "Body": "The lake is still, its surface unnaturally smooth.<br>Your reflection stares back at you…<br>but it lingers a moment too long before matching your movement.",
+            "Choices": [
+                {
+                    "Text": "Random Campfire",
+                    "Target": "Random Campfire"
+                },
+                {
+                    "Text": "Forest Path",
+                    "Target": "Forest Path"
+                }
+            ]
+        },
+        "Storage Area": {
+            "Body": "Old crates and tools are scattered across the shed.<br>Most are rusted shut, but one box has been recently opened.<br>Inside, you find a small, cold metal key.",
+            "Item": "Rusty Key",
+            "Choices": [
+                {
+                    "Text": "Maintenance Room",
+                    "Target": "Maintenance Room"
+                },
+                {
+                    "Text": "Forest Path",
+                    "Target": "Forest Path"
+                }
+            ]
+        },
+        "Dock": {
+            "Body": "The wooden dock creaks under your weight.<br>The water below is too dark to see through.<br>For a brief second, something shifts beneath the surface before disappearing.",
+            "Choices": [
+                {
+                    "Text": "Underground Hallway",
+                    "Target": "Underground Hallway"
+                },
+                {
+                    "Text": "Random Campfire",
+                    "Target": "Random Campfire"
+                }
+            ]
+        },
+        "Underground Hallway": {
+            "Body": "The air is thick and suffocating underground.<br>The walls are lined with strange markings, carved over and over again.<br>The deeper you go, the louder the distant whispering becomes.",
+            "Choices": [
+                {
+                    "Text": "Basement Entrance",
+                    "Target": "Basement Entrance",
+                    "Requires": "Rusty Key"
+                },
+                {
+                    "Text": "Dock",
+                    "Target": "Dock"
+                }
+            ]
+        },
+        "Random Campfire": {
+            "Body": "You encounter a random campfire.<br>It seems to be burning, but there’s no source of fuel nearby.<br>You notice writing etched into the ground around it reading,<br>\"DONT GO DOWN\".",
+            "Choices": [
+                {
+                    "Text": "Dock",
+                    "Target": "Dock"
+                },
+                {
+                    "Text": "Lake",
+                    "Target": "Lake"
+                }
+            ]
+        },
+        "Maintenance Room": {
+            "Body": "Tools hang from the walls, many missing or out of place.<br>A faint metallic clanging echoes from somewhere deeper, though nothing here is moving.",
+            "Choices": [
+                {
+                    "Text": "Generator Room",
+                    "Target": "Generator Room"
+                }
+            ]
+        },
+        "Generator Room": {
+            "Body": "A large generator sits in the center of the room, quietly humming.<br>The lights flicker as it struggles to stay alive.<br>Something about the rhythm feels… intentional.",
+            "Choices": [
+                {
+                    "Text": "Broadcast Room",
+                    "Target": "Broadcast Room"
+                }
+            ]
+        },
+        "Broadcast Room": {
+            "Body": "Rows of old monitors and equipment fill the room.<br>One screen flickers to life with static.<br>A distorted voice crackles through the speakers,<br>cutting in and out,<br>as if trying to say something important.",
+            "Type": "Broadcast",
+            "Choices": [
+                {
+                    "Text": "Basement Entrance",
+                    "Target": "Basement Entrance"
+                }
+            ]
+        },
+        "Basement Entrance": {
+            "Body": "A heavy metal door blocks the way forward.<br>It's tightly sealed with a rusted lock.<br>Faint noises echo from the other side—slow, uneven sounds that don’t seem human.",
+            "Choices": [
+                {
+                    "Text": "Ritual Chamber",
+                    "Target": "Ritual Chamber"
+                },
+                {
+                    "Text": "Underground Hallway",
+                    "Target": "Underground Hallway"
+                },
+                {
+                    "Text": "Broadcast Room",
+                    "Target": "Broadcast Room"
+                }
+            ]
+        },
+        "Ritual Chamber": {
+            "Body": "A massive circular room opens before you.<br>Symbols cover the floor, drawn in something dark and dried.<br>At the center lies a broken recording device… still playing a distorted signal.<br>As you step closer, the sound grows louder, until everything goes silent.<br><br><br>The bridging tree lured you in.<br>Previously known as SmileHood, the virus was never cured but contained within the camp.<br>Now, it’s free to spread beyond these woods again."
+        }
+    }
+}
